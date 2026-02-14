@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-# Hi there 👋
-
 I am a Computer Science Engineering student passionate about learning programming and building projects.
 
 🌱 Currently learning:
